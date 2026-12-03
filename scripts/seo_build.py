@@ -327,6 +327,8 @@ def _linked_slugs(doc):
 def related_block(p, posts, doc):
     by_slug = {q["slug"]: q for q in posts}
     already = _linked_slugs(re.sub(r"<!-- RELATED:START.*?<!-- RELATED:END -->", "", doc, flags=re.S))
+    # UK-focus rule: never suggest US/Canada posts as related reading
+    already |= {"best-legal-ai-for-mid-sized-law-firms-in-the-us", "can-canadian-lawyers-use-ai-to-draft-contracts", "can-us-lawyers-use-ai-to-draft-contracts"}
     pool_pri = [s for s in PRIORITY_POSTS if s in by_slug and s != p["slug"] and s not in already]
     picks = _rot(p["slug"], pool_pri, 2)
     # Neighbours in date order (next older, next newer, cyclic): first within the
