@@ -409,3 +409,45 @@ h2{font-size:clamp(32px,4.2vw,46px);margin-bottom:16px;max-width:760px}
 .related-reading-section .related-reading{border-top:0;margin-top:0}
 
 .guide-group{margin:40px 0}.guide-group li{margin:12px 0}.guide-group li span{color:var(--text-dim,#5b6170);font-size:.95em}
+
+/* Checklist offer above the blog "Book a demo" block */
+.checklist-offer{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);padding:18px 22px;margin:32px 0 0;font-size:16px;line-height:1.6;color:var(--ink-2)}
+.checklist-offer p{margin:0}
+.checklist-offer a{color:var(--accent-ink);text-decoration:underline;text-decoration-color:var(--accent-light);text-underline-offset:3px}
+.checklist-offer a:hover{text-decoration-color:var(--accent-ink)}
+
+/* Printable legal AI evaluation checklist */
+.checklist-page .article-wrap{max-width:860px}
+.checklist-actions{margin:8px 0 28px}
+.eval-checklist{list-style:none;margin:0 0 22px;padding:0}
+.eval-checklist li{margin:0 0 10px}
+.eval-checklist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.eval-checklist input[type="checkbox"]{flex:0 0 16px;width:16px;height:16px;margin-top:5px;accent-color:var(--ink)}
+.score-sheet td{height:42px;min-width:88px}
+.checklist-page .table-wrap table{min-width:640px}
+
+@media print{
+  body.checklist-page{background:#fff;color:#000}
+  body.checklist-page .site-nav,
+  body.checklist-page .site-footer,
+  body.checklist-page .cookie-banner,
+  body.checklist-page .cookie-settings,
+  body.checklist-page #cookie-settings-link,
+  body.checklist-page button,
+  body.checklist-page .checklist-actions,
+  body.checklist-page .burger{display:none!important}
+  body.checklist-page .article-wrap{max-width:none;padding:0;margin:0}
+  body.checklist-page .article{font-size:12pt;line-height:1.45;color:#000}
+  body.checklist-page .article a{color:#000;text-decoration:none}
+  body.checklist-page .answer-box,
+  body.checklist-page .table-wrap,
+  body.checklist-page .callout{break-inside:avoid;border-color:#bbb;background:#fff}
+  body.checklist-page .eval-checklist input[type="checkbox"]{
+    -webkit-appearance:none;appearance:none;flex:0 0 12px;width:12px;height:12px;
+    min-width:12px;min-height:12px;margin-top:3px;
+    border:1.5px solid #000;border-radius:2px;background:#fff;accent-color:#000
+  }
+  body.checklist-page .score-sheet td{height:36px}
+  body.checklist-page .table-wrap{overflow:visible}
+  body.checklist-page .table-wrap table{min-width:0;width:100%}
+}

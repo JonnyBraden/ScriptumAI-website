@@ -30,6 +30,7 @@ Scriptum AI is based in Northern Ireland and backed by TechStart and Invest NI. 
 - [Security](https://tryscriptum.ai/security): data location, firm isolation, encryption, certifications in progress
 - [AI policy](https://tryscriptum.ai/ai-policy): lawyer approval of every AI output, no training on customer data, firm-owned knowledge
 - [Sub-processors](https://tryscriptum.ai/sub-processors): every third party used to provide the service and where data is processed
+- [Legal AI evaluation checklist for UK firms](https://tryscriptum.ai/legal-ai-evaluation-checklist): printable checklist for evaluating legal AI tools
 
 ## Comparisons and buying guides
 
