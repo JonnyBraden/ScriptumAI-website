@@ -462,4 +462,41 @@ var GA_MEASUREMENT_ID = 'G-KYCT58VXEP';
     stopAnalytics();
     if (!activeRecord) showBanner('choice', true);
   }
+
+  /* Custom events fire only after analytics consent, and only when gtag is loaded. */
+  function trackEvent(name, params) {
+    if (!analyticsAllowed) return;
+    if (!measurementIdIsConfigured()) return;
+    if (window['ga-disable-' + measurementId()]) return;
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', name, params || {});
+  }
+
+  function closestElement(node, tagName) {
+    while (node && node !== document) {
+      if (node.tagName === tagName) return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+
+  function normalisedText(el) {
+    return String((el && el.textContent) || '').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+  }
+
+  document.addEventListener('click', function (event) {
+    var printBtn = closestElement(event.target, 'BUTTON');
+    if (printBtn && (printBtn.getAttribute('data-checklist-print') === 'true' ||
+        /^print this checklist$/i.test(normalisedText(printBtn)))) {
+      trackEvent('checklist_print', { page_path: location.pathname });
+      return;
+    }
+    var link = closestElement(event.target, 'A');
+    if (link && /^book a demo$/i.test(normalisedText(link))) {
+      trackEvent('demo_cta_click', {
+        link_url: link.getAttribute('href') || '',
+        page_path: location.pathname
+      });
+    }
+  }, true);
 })();
