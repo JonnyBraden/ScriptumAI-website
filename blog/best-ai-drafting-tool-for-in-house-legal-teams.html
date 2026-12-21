@@ -140,27 +140,36 @@
 </script>
 </head>
 <body>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true"></span>Scriptum</a>
-    <nav class="nav" id="site-nav">
-      <div class="nav-item">
-        <a href="/#agents" class="nav-trigger">Product</a>
-        <div class="nav-menu">
-          <a href="../product/draft.html"><strong>Draft</strong><span>Word add-in, from your precedents</span></a>
-          <a href="../product/collaborate.html"><strong>Collaborate</strong><span>One workspace for firm and client</span></a>
-          <a href="../product/negotiate.html"><strong>Negotiate</strong><span>Counterparty markup, on your terms</span></a>
-          <a href="../product/clause-library.html"><strong>Clause library</strong><span>Institutional knowledge you own</span></a>
+<header class="site-nav">
+  <div class="nav-inner">
+    <a aria-label='Scriptum AI home' class='logo' href='/'><span class="logo-mark" aria-hidden="true"></span>Scriptum</a>
+    <nav class="nav-menu" id="nav-menu" aria-label="Main">
+      <div class="drop">
+        <button class="drop-btn" type="button" aria-expanded="false">Product</button>
+        <div class="drop-menu">
+          <a href='/product/draft'><strong>Draft</strong><span>AI-assisted drafting in Microsoft Word, from your firm's own precedents.</span></a>
+          <a href='/product/collaborate'><strong>Collaborate</strong><span>One secure workspace for your team, your client and opposing counsel.</span></a>
+          <a href='/product/negotiate'><strong>Negotiate</strong><span>Instant redlines, issues lists and a record of every position you take.</span></a>
+          <a href='/product/clause-library'><strong>Clause library</strong><span>Every clause your firm has agreed, with its negotiation history.</span></a>
         </div>
       </div>
-      <a href="/pricing">Pricing</a>
-      <a href="/security">Security</a>
-      <a href="/guides">Guides</a>
-      <a href="/blog/">Blog</a>
+      <a href='/#agents'>Agents</a>
+      <a href='/#knowledge'>Knowledge</a>
+      <a href='/security'>Security</a>
+      <a href='/pricing'>Pricing</a>
+      <div class="drop">
+        <button class="drop-btn" type="button" aria-expanded="false">Resources</button>
+        <div class="drop-menu">
+          <a href='/blog/'><strong>Blog</strong><span>Writing for transactional lawyers on AI, drafting and knowledge.</span></a>
+          <a href='/guides'><strong>Guides</strong><span>Longer-form guides and reference material for your team.</span></a>
+        </div>
+      </div>
     </nav>
-    <div class="header-actions">
-      <a class="btn-primary" href="/#demo">Book a demo</a>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <div class="nav-cta">
+      <a class='btn btn-dark btn-sm' href='/#demo'>Book a demo</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-controls="nav-menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
   </div>
 </header>
@@ -288,9 +297,9 @@
       <span>&copy; 2026 Scriptum AI. All rights reserved.</span>
     </div>
     <div class="footer-cols">
-      <div class="footer-col"><strong>Product</strong><a href="../product/draft.html">Draft</a><a href="../product/collaborate.html">Collaborate</a><a href="../product/negotiate.html">Negotiate</a><a href="../product/clause-library.html">Clause library</a><a href="../pricing.html">Pricing</a></div>
-      <div class="footer-col"><strong>Resources</strong><a href="../blog/index.html">Blog</a><a href="../guides.html">Guides</a></div>
-      <div class="footer-col"><strong>Company</strong><a href="../security.html">Security</a><a href="../index.html#contact">Contact</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of service</a><a href="../data-protection.html">Data protection</a><a href="../ai-policy.html">AI policy</a><a href="../sub-processors.html">Sub-processors</a></div>
+      <div class="footer-col"><strong>Product</strong><a href='/product/draft'>Draft</a><a href='/product/collaborate'>Collaborate</a><a href='/product/negotiate'>Negotiate</a><a href='/product/clause-library'>Clause library</a><a href='/pricing'>Pricing</a></div>
+      <div class="footer-col"><strong>Resources</strong><a href='/blog/'>Blog</a><a href='/guides'>Guides</a></div>
+      <div class="footer-col"><strong>Company</strong><a href='/security'>Security</a><a href='/#contact'>Contact</a><a href='/privacy'>Privacy policy</a><a href='/terms'>Terms of service</a><a href='/data-protection'>Data protection</a><a href='/ai-policy'>AI policy</a><a href='/sub-processors'>Sub-processors</a></div>
     </div>
   </div>
 </footer>
