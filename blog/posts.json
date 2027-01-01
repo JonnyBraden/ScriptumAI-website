@@ -873,12 +873,13 @@
   },
   {
     "slug": "gdpr-and-legal-ai-what-firms-should-know",
-    "title": "GDPR and legal AI: what firms should know",
-    "excerpt": "GDPR and legal AI raises real questions for transactional firms processing personal data through AI tools. Here is what firms should know before deploying AI on live matters.",
+    "title": "GDPR compliant legal AI: a UK checklist for law firms",
+    "excerpt": "GDPR compliant legal AI: a checklist for UK law firms and in-house teams covering model training, data transfers, contracts, rollout and costs in pounds.",
     "tag": "Compliance",
     "date": "2026-06-26",
-    "readingTime": "3 min read",
-    "author": ""
+    "readingTime": "8 min read",
+    "author": "",
+    "updated": "2027-01-01"
   },
   {
     "slug": "managing-hallucination-risk-in-legal-ai",
